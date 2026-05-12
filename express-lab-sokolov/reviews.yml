@@ -1,0 +1,26 @@
+info:
+  name: reviews
+  type: http
+  seq: 12
+
+http:
+  method: POST
+  url: "{{url}}api/books/:id/reviews"
+  params:
+    - name: id
+      value: "5"
+      type: path
+  body:
+    type: json
+    data: |-
+      {
+        "rating": 4,
+        "comment": "Really smooth experience overall. The interface is clean and intuitive."
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

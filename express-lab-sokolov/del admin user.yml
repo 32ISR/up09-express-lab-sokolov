@@ -1,0 +1,19 @@
+info:
+  name: del admin user
+  type: http
+  seq: 24
+
+http:
+  method: DELETE
+  url: "{{url}}api/admin/users/:id"
+  params:
+    - name: id
+      value: "1"
+      type: path
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

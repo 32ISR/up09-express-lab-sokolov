@@ -1,0 +1,23 @@
+info:
+  name: register
+  type: http
+  seq: 1
+
+http:
+  method: POST
+  url: "{{url}}api/auth/register"
+  body:
+    type: json
+    data: |-
+      {
+        "username": "user_4829x",
+        "password": "X9p!d3kLq7@z",
+        "email": "alex.romanov92@example.com"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

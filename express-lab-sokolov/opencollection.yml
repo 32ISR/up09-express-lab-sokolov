@@ -1,0 +1,29 @@
+opencollection: 1.0.0
+
+info:
+  name: express-lab-sokolov
+config:
+  proxy:
+    inherit: true
+    config:
+      protocol: http
+      hostname: ""
+      port: ""
+      auth:
+        username: ""
+        password: ""
+      bypassProxy: ""
+
+request:
+  headers:
+    - name: Authorization
+      value: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6NSwidXNlcm5hbWUiOiJ1c2VyXzQ4Mjl4IiwiZW1haWwiOiJhbGV4LnJvbWFub3Y5MkBleGFtcGxlLmNvbSIsInJvbGUiOiJ1c2VyIiwiY3JlYXRlZEF0IjoiMjAyNi0wNS0xMiAxNDowNjowNiIsImlhdCI6MTc3ODU5NDc2NiwiZXhwIjoxNzc4NjgxMTY2fQ.fTbmgXzsv-ojQkLvswpPwveTGvxI0iAfp5wLkGE3aAE
+  variables:
+    - name: url
+      value: https://fictional-zebra-97gqpxp79qg3x97p-3000.app.github.dev/
+bundled: false
+extensions:
+  bruno:
+    ignore:
+      - node_modules
+      - .git

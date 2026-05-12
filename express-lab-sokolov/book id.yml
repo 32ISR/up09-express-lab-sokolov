@@ -1,0 +1,29 @@
+info:
+  name: book id
+  type: http
+  seq: 26
+
+http:
+  method: PUT
+  url: "{{url}}api/books/:id"
+  params:
+    - name: id
+      value: "6"
+      type: path
+  body:
+    type: json
+    data: |-
+      {
+        "title": "Silent Horizons",
+        "author": "Jordan Ellis",
+        "year": 2019,
+        "genre": "Adventure",
+        "description": "A former pilot is forced out of retirement for a final mission across uncharted skies where navigation systems no longer work."
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
